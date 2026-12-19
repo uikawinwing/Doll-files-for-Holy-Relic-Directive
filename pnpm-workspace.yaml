@@ -1,8 +1,11 @@
 allowBuilds:
   '@parcel/watcher': true
+<<<<<<< HEAD
   '@tailwindcss/oxide': true
   electron: true
   esbuild: true
   javascript-obfuscator: true
+=======
+>>>>>>> ff8b18154b005eb6d0376a11ef6c9c1cbcc6440b
   unrs-resolver: true
   vue-demi: true
