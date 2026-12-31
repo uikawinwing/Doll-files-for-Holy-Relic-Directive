@@ -1,6 +1,9 @@
 node_modules
+<<<<<<< HEAD
 .pnpm-store
 .worldbook
+=======
+>>>>>>> a988a062b7e9a93a77c722da94943cbf298b438b
 
 .DS_Store
 Thumbs.db
